@@ -11,13 +11,14 @@ const prompt = `You are a study-notes writer.
 Turn the transcript below into structured revision notes.
 Use headings, bullet points, and bold key terms.
 Only use information from the transcript. Do not add outside facts.
+End with 5 MCQs with answers. Also create a date or year-wise higlights.
 
 Transcript:
 ${text}`;
 
 // 3. Call Gemini
 const res = await ai.models.generateContent({
-  model: "gemini-3.8-flash",
+  model: "gemini-3.5-flash-lite",
   contents: prompt,
 });
 
